@@ -16,3 +16,7 @@ while ($true) {
     $Mouse::mouse_event(0x0004, $X, $Y, 0, [UIntPtr]::Zero);
     Start-Sleep -Seconds 1;
 }
+https://docs.google.com/document/d/1uLb1WEUneM1tOSSMdG7oa8-unS4LNIyaE5oaLuSTyLc/edit?usp=drivesdk
+
+
+
